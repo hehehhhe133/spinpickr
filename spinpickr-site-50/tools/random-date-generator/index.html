@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Random Date Generator &amp; Date Picker | SpinPickr</title>
+<meta name="description" content="Pick random dates between a start and end date. Generate one or more dates and avoid repeats with this free online date picker.">
+<link rel="canonical" href="https://spinpickr.com/tools/random-date-generator/">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="SpinPickr"><meta property="og:title" content="Random Date Generator &amp; Date Picker | SpinPickr"><meta property="og:description" content="Pick calendar dates in a custom range, with optional unique results and no signup."><meta property="og:url" content="https://spinpickr.com/tools/random-date-generator/"><meta property="og:image" content="https://spinpickr.com/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Random Date Generator &amp; Date Picker | SpinPickr"><meta name="twitter:description" content="Pick random dates between a start and end date. Generate one or more dates and avoid repeats with this free online date picker."><meta name="twitter:image" content="https://spinpickr.com/og-image.png">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are the start and end dates included?","acceptedAnswer":{"@type":"Answer","text":"Yes. Both dates are part of the selectable range."}},{"@type":"Question","name":"Can I pick several dates without repeats?","acceptedAnswer":{"@type":"Answer","text":"Yes. Turn on the no-repeats option and request no more dates than the number of calendar days in the range."}},{"@type":"Question","name":"Does it account for leap years?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dates are calculated as calendar days, so leap days within the selected range are included."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://spinpickr.com/"},{"@type":"ListItem","position":2,"name":"Quick Random Tools","item":"https://spinpickr.com/tools/"},{"@type":"ListItem","position":3,"name":"Random Date Generator","item":"https://spinpickr.com/tools/random-date-generator/"}]}</script>
+</head>
+<body><div class="wrap">
+<header><a class="logo" href="/" style="text-decoration:none;color:inherit"><i></i>Spin<b>Pickr</b></a><nav><a href="/tools/">Quick Tools</a><a href="/food-wheels/">Food Wheels</a><a href="/classroom-wheels/">Classroom Wheels</a><a href="/fun-wheels/">Fun &amp; Everyday</a><a href="/seasonal-wheels/">Seasonal</a></nav></header>
+<div class="crumb"><a href="/">Home</a> / <a href="/tools/">Quick Tools</a> / Random Date Generator</div>
+<h1>Random Date Generator</h1>
+<p class="sub">Choose a start date, an end date and the number of calendar dates you need.</p>
+<section class="tool-card">
+<form class="tool-form" data-tool="dates">
+<div class="tool-fields">
+<label class="tool-control" for="dateFrom">Start date<input id="dateFrom" name="from" type="date" required></label>
+<label class="tool-control" for="dateTo">End date<input id="dateTo" name="to" type="date" required></label>
+<label class="tool-control" for="dateQuantity">How many dates?<input id="dateQuantity" name="quantity" type="number" min="1" max="100" step="1" value="1" required></label>
+</div>
+<label class="tool-check"><input name="unique" type="checkbox"><span><strong>No repeated dates</strong><br><span class="tool-note">Each date will be different; the range must include enough calendar days.</span></span></label>
+<p class="tool-note">The start date and end date are both included. Leap days are handled as regular calendar dates.</p>
+<div class="tool-actions"><button class="btn" type="submit">Generate random date</button><button class="btn ghost" type="button" data-copy disabled>Copy result</button></div>
+<p class="tool-status" data-status role="status" aria-live="polite">Choose a date range to begin.</p>
+<div class="tool-output" data-output aria-live="polite"></div>
+</form>
+</section>
+<article>
+<h2>Pick a date inside your range</h2>
+<p>Set the first and last dates you want included. The generator treats both as valid results and counts real calendar days in between. Ask for one date or a list of dates, then copy the result.</p>
+<h2>When to use a random date picker</h2>
+<p>Choose a day for a group activity, select a writing-prompt date, schedule a casual challenge, or make a date-based game. If every result must be different, enable <strong>No repeated dates</strong>. The tool checks the number of available days before it draws.</p>
+<h2>How it works</h2>
+<ol class="tool-howto"><li>Select the start and end dates.</li><li>Choose how many dates to generate.</li><li>Turn on no repeats if a date should appear only once, then generate and copy.</li></ol>
+<h2>Frequently asked questions</h2>
+<h3>Are the range endpoints included?</h3><p>Yes. Both the start date and the end date can be selected.</p>
+<h3>Does this handle leap years?</h3><p>Yes. It counts calendar days, including February 29 when it falls in the selected range.</p>
+<h3>Are my dates saved?</h3><p>No. The tool runs in your browser and does not save the selected range.</p>
+<p>See the <a href="/tools/">quick random tools hub</a> for number, team, pair and list-order generators.</p>
+</article>
+<footer>© <span id="year">2026</span><script>document.getElementById("year").textContent=new Date().getFullYear()</script> SpinPickr · <a href="/how-to-use-a-decision-wheel.html">Guide</a> · <a href="/privacy.html">Privacy</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></footer>
+</div><script src="/tools.js" defer></script></body></html>
