@@ -1,0 +1,26 @@
+# SpinPickr
+
+> SpinPickr is a free, browser-based wheel spinner and random picker workbench with provably fair SHA-256 pre-spin commitments, HMAC-SHA-256 outcomes, custom weights, hidden entry notes, multi-wheel boards, spin video recording and 22 randomizer tools. All data stays in the visitor's browser; no account is required.
+
+## Core workbenches
+- [Spin the Wheel](https://spinpickr.com/spin-the-wheel/): Full-featured customizable wheel spinner with weights, hidden info, images, rules and proofs.
+- [Wheel of Names](https://spinpickr.com/wheel-of-names/): Random name picker wheel for classrooms, giveaways and groups.
+- [Homepage & Wheel Catalog](https://spinpickr.com/): Searchable directory of 113 ready-made wheels and all 22 tools.
+- [Decision Maker](https://spinpickr.com/decision-maker/): Random decision helper for breaking choice paralysis.
+
+## Flagship pro tools
+- [Multi-Wheel Spinner](https://spinpickr.com/tools/multi-wheel-spinner/): Spin 2, 4, 6 or 8 independent wheels simultaneously.
+- [Provably Fair Verifier & Replay](https://spinpickr.com/tools/provably-fair-verifier/): Verify SHA-256 commitments and replay HMAC-SHA-256 draws independently in-browser.
+- [Secret Santa Generator](https://spinpickr.com/tools/secret-santa-generator/): Private per-person reveal links, exclusions and no self-pairings.
+- [Twitch Giveaway Picker](https://spinpickr.com/tools/twitch-giveaway-picker/): Anonymous read-only Twitch public chat random winner picker with keyword filter.
+- [Random Challenges & Dares](https://spinpickr.com/random-challenges/): 140 safety-screened random challenges with filters and timer.
+- [Truth or Dare Generator](https://spinpickr.com/tools/truth-or-dare-generator/): 192 prompts by audience and intensity.
+- [All 22 Random Tools](https://spinpickr.com/tools/): Full tool directory.
+
+## Creator integrations
+- [OBS Wheel Overlay](https://spinpickr.com/obs-wheel-overlay/): Transparent browser source wheel for OBS Studio.
+- [Embed Wheel Builder](https://spinpickr.com/embed-wheel/): Visual iframe embed generator for websites and LMS pages.
+
+## Categories & trust
+- [Classroom Wheels](https://spinpickr.com/classroom-wheels/) · [Food Wheels](https://spinpickr.com/food-wheels/) · [Fun Wheels](https://spinpickr.com/fun-wheels/) · [Seasonal Wheels](https://spinpickr.com/seasonal-wheels/)
+- [How to Use a Decision Wheel](https://spinpickr.com/how-to-use-a-decision-wheel.html) · [Privacy Policy](https://spinpickr.com/privacy.html) · [About SpinPickr](https://spinpickr.com/about.html) · [XML Sitemap](https://spinpickr.com/sitemap.xml)
