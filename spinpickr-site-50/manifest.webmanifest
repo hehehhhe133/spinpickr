@@ -1,0 +1,28 @@
+{
+  "name": "SpinPickr \u2014 Pro Wheel Spinner & Random Tools",
+  "short_name": "SpinPickr",
+  "description": "Provably fair wheel spinner, multi-wheel boards and 22 random picker tools.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F3EEE5",
+  "theme_color": "#141816",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
